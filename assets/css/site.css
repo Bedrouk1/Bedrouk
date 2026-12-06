@@ -543,3 +543,8 @@ img, svg { max-width: 100%; }
   .ai-lab-tools { grid-template-columns: 1fr; }
   .ai-lab-footer .button { width: 100%; justify-content: center; }
 }
+
+/* Final responsive and accessibility refinements */
+@media (max-width: 620px) {
+  .scroll-cue { display: none; }
+}
