@@ -4,7 +4,7 @@
 
 # ✦ BEDROUK
 
-### Personal Portfolio · Learning Hub · Machine Learning Academy
+### Personal Portfolio · AI Lab · Machine Learning Academy
 
 <p>
   <img src="https://img.shields.io/badge/STATUS-ACTIVE-22c55e?style=for-the-badge" alt="Project status: active" />
@@ -14,7 +14,7 @@
 
 **A personal digital space for technology, projects, and continuous learning.**
 
-[🌐 Open Website](https://bedrouk1.github.io/Bedrouk/) · [📚 Open ML Academy](https://bedrouk1.github.io/Bedrouk/academy.html) · [💻 Repository](https://github.com/Bedrouk1/Bedrouk)
+[🌐 Open Website](https://bedrouk1.github.io/Bedrouk/) · [🧠 Explore AI Lab](https://bedrouk1.github.io/Bedrouk/#ai-lab) · [📚 Open ML Academy](https://bedrouk1.github.io/Bedrouk/academy.html) · [💻 Repository](https://github.com/Bedrouk1/Bedrouk)
 
 </div>
 
@@ -33,7 +33,8 @@ BEDROUK is a personal portfolio and learning hub. The main page uses a dark futu
 - 🪐 Custom vector artwork for the hero and profile sections
 - ✨ Lightweight scroll reveals, navigation feedback, and reduced-glow mode
 - 🧩 Project cards for AURA Agent, ECHO: The Last Civilization, and Macro Studio
-- 🧠 Separate Machine Learning Academy with interactive lessons
+- 🧠 Dedicated AI Lab for ChatGPT, Claude, LLMs, prompt engineering, and AI workflows
+- 📚 Separate Machine Learning Academy with interactive lessons
 - ♿ Keyboard-friendly navigation, focus states, and reduced-motion support
 - ⚡ Static website with no build step or runtime framework required
 
