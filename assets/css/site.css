@@ -154,7 +154,7 @@ img, svg { max-width: 100%; }
 .status-title { margin: 12px 0 4px; font-size: 14px; font-weight: 700; }
 .status-sub { color: var(--muted); font-size: 10px; }
 .status-meter { height: 4px; margin-top: 13px; border-radius: 20px; background: rgba(255,255,255,.13); overflow: hidden; }
-.status-meter span { display: block; width: 72%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #43dfff, #a768ff); box-shadow: 0 0 12px #43dfff; }
+.status-meter span { display: block; width: 100%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #43dfff, #a768ff); box-shadow: 0 0 12px #43dfff; }
 .status-wave { display: flex; align-items: end; gap: 4px; height: 22px; margin-top: 12px; }
 .status-wave i { flex: 1; height: var(--h); background: linear-gradient(to top, rgba(62,211,255,.18), #4cdcff); border-radius: 3px 3px 0 0; opacity: .72; }
 .scroll-cue { position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); display: grid; justify-items: center; gap: 4px; color: #aab5d1; font-size: 10px; }
