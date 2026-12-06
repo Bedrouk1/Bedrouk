@@ -1,7 +1,4 @@
-<!--
-  BEDROUK | Project README
-  Keep this document updated whenever the site structure or features change.
--->
+<!-- BEDROUK | Project README -->
 
 <div align="center">
 
@@ -11,11 +8,11 @@
 
 <p>
   <img src="https://img.shields.io/badge/STATUS-ACTIVE-22c55e?style=for-the-badge" alt="Project status: active" />
-  <img src="https://img.shields.io/badge/INTERFACE-FA%20%2F%20EN-06b6d4?style=for-the-badge" alt="Persian and English" />
-  <img src="https://img.shields.io/badge/HOSTING-GITHUB%20PAGES-8b5cf6?style=for-the-badge" alt="GitHub Pages" />
+  <img src="https://img.shields.io/badge/DESIGN-DARK%20FUTURISTIC-8b5cf6?style=for-the-badge" alt="Dark futuristic design" />
+  <img src="https://img.shields.io/badge/HOSTING-GITHUB%20PAGES-06b6d4?style=for-the-badge" alt="GitHub Pages" />
 </p>
 
-**A personal digital space for projects, learning, and experimentation.**
+**A personal digital space for technology, projects, and continuous learning.**
 
 [🌐 Open Website](https://bedrouk1.github.io/Bedrouk/) · [📚 Open ML Academy](https://bedrouk1.github.io/Bedrouk/academy.html) · [💻 Repository](https://github.com/Bedrouk1/Bedrouk)
 
@@ -27,46 +24,53 @@
 
 ### Overview
 
-BEDROUK is a bilingual personal portfolio with a dedicated Machine Learning learning area. It brings project presentation and educational content together in one responsive website.
+BEDROUK is a personal portfolio and learning hub. The main page uses a dark futuristic visual identity, while the separate Machine Learning Academy provides a focused learning space.
 
 ### Highlights
 
-- 🌌 Dark futuristic visual direction with subtle neon accents
-- 🌍 Persian and English interface
-- 📱 Responsive layout for desktop and mobile
-- ✨ Smooth transitions and scroll-based reveal effects
-- 🧠 Dedicated Machine Learning Academy with beginner-friendly explanations
-- ∑ Mathematical formulas explained symbol by symbol
-- 🎞️ Animated visual walkthroughs for each core concept and algorithm
-- 🧭 Step-by-step interactive lesson diagrams
-- 📚 Clear academy entry point on the main portfolio page
-- 💻 Python examples presented in a code-focused learning layout
-- 📖 Lessons, explanations, and key learning notes
+- 🌌 Cinematic dark interface with violet and cyan ambient lighting
+- 📱 Responsive layouts for desktop, tablet, and mobile
+- 🪐 Custom vector artwork for the hero and profile sections
+- ✨ Lightweight scroll reveals, navigation feedback, and reduced-glow mode
+- 🧩 Project cards for AURA Agent, ECHO: The Last Civilization, and Macro Studio
+- 🧠 Separate Machine Learning Academy with interactive lessons
+- ♿ Keyboard-friendly navigation, focus states, and reduced-motion support
+- ⚡ Static website with no build step or runtime framework required
 
 ### Project structure
 
 ```text
 Bedrouk/
-├── index.html       # Main portfolio page
-├── academy.html     # Machine Learning learning space
-├── README.md        # Project overview and documentation
-└── supabase/        # Backend-related project resources
+├── index.html                    # Main responsive portfolio
+├── academy.html                  # Machine Learning learning space
+├── academy.css                   # Academy styles
+├── academy.js                    # Academy interactions
+├── assets/
+│   ├── css/
+│   │   └── site.css              # Main portfolio styles
+│   ├── js/
+│   │   └── site.js               # Main portfolio interactions
+│   └── images/
+│       ├── hero-scene.svg        # Cosmic hero artwork
+│       └── hooded-profile.svg    # Profile illustration
+├── README.md
+└── supabase/                     # Existing backend-related resources
 ```
 
 ### Run locally
 
 1. Clone or download this repository.
 2. Open `index.html` in a modern browser.
-3. Open `academy.html` to explore the learning area.
+3. Open `academy.html` to explore the Machine Learning learning area.
 
-No build step is required for the current static pages.
+No build step is required for the static website.
 
 ### Deploy with GitHub Pages
 
 1. Open **Settings → Pages** in the repository.
 2. Select **Deploy from a branch**.
 3. Choose `main` and the `/ (root)` folder.
-4. Save and wait for the deployment to finish.
+4. Save and wait for the deployment to complete.
 
 ---
 
@@ -74,34 +78,22 @@ No build step is required for the current static pages.
 
 ### درباره پروژه
 
-BEDROUK یک وب‌سایت شخصی دو‌زبانه است که بخش معرفی، نمایش پروژه‌ها و آکادمی آموزش یادگیری ماشین را در یک محیط یکپارچه جمع می‌کند.
+BEDROUK یک فضای دیجیتال شخصی برای معرفی پروژه‌ها، مسیر یادگیری و آزمایش فناوری‌های مختلف است. صفحه اصلی با طراحی تاریک و آینده‌نگر بازطراحی شده و آکادمی یادگیری ماشین همچنان به‌صورت یک صفحه مستقل در دسترس است.
 
 ### امکانات
 
-- 🌌 طراحی تیره با حال‌وهوای آینده‌نگر و جزئیات نئونی
-- 🌍 رابط فارسی و انگلیسی
-- 📱 سازگار با موبایل و دسکتاپ
-- ✨ حرکت‌های نرم و انیمیشن هنگام اسکرول
-- 🧠 آکادمی آموزش Machine Learning با توضیح مناسب مبتدی‌ها
-- ∑ فرمول‌های ریاضی با معنی تک‌تک نمادها و مثال عددی
-- 🎞️ موشن اختصاصی برای نمایش سازوکار شش فصل آموزشی
-- 🧭 مراحل تعاملی برای دنبال کردن روند اجرای مدل
-- 💻 نمونه‌کدهای Python همراه با توضیح
-
-### ساختار فایل‌ها
-
-- `index.html` — صفحه اصلی پورتفولیو
-- `academy.html` — محیط آموزشی یادگیری ماشین
-- `README.md` — معرفی و راهنمای پروژه
-- `supabase/` — منابع مرتبط با بخش بک‌اند
+- 🌌 طراحی سینمایی با رنگ‌های بنفش و آبی نئونی
+- 📱 سازگار با موبایل، تبلت و دسکتاپ
+- 🪐 تصویرسازی‌های برداری اختصاصی برای بخش اصلی و پروفایل
+- ✨ انیمیشن‌های سبک، منوی موبایل و حالت کاهش نورهای تزئینی
+- 🧩 معرفی پروژه‌های AURA Agent، ECHO و Macro Studio
+- 🧠 حفظ آکادمی مستقل آموزش Machine Learning
+- ♿ پشتیبانی از صفحه‌کلید و تنظیمات کاهش حرکت
+- ⚡ بدون نیاز به فرایند Build یا فریم‌ورک اجرایی
 
 ### اجرای محلی
 
-مخزن را دریافت کن و فایل `index.html` را با مرورگر باز کن. برای ورود مستقیم به آکادمی نیز می‌توانی فایل `academy.html` را باز کنی.
-
-### انتشار رایگان
-
-در تنظیمات مخزن، وارد **Settings → Pages** شو، گزینه انتشار از Branch را انتخاب کن و Branch برابر `main` و پوشه `/ (root)` را قرار بده.
+مخزن را دریافت کن و فایل `index.html` را با مرورگر باز کن. برای ورود به آکادمی نیز فایل `academy.html` را اجرا کن.
 
 ---
 
