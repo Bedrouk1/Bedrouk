@@ -15,6 +15,53 @@
  'آزمایشگاه یادگیری BEDROUK':'BEDROUK Learning Lab','یادگیری ماشین،':'Machine learning,','از پایه تا درک واقعی.':'from foundations to real understanding.','اینجا فقط کد حفظ نمی‌کنی. قدم‌به‌قدم می‌فهمی داده چیست، مدل چطور یاد می‌گیرد، هر ابزار چرا استفاده می‌شود و چطور نتیجه را ارزیابی کنی.':'You will not just memorize code. Learn what data is, how models learn, why each tool is used, and how to evaluate results.','شروع یادگیری':'Start learning','دیدن مسیر آموزشی':'View learning path','فصل آموزشی':'Chapters','دو زبان':'Bilingual','مثال‌محور':'Example-driven','پیشرفت یادگیری تو':'Your learning progress','تکمیل شده':'completed','با تکمیل هر فصل، مسیرت را ثبت کن.':'Complete chapters to track your progress.','نقشه راه دوره':'Course roadmap','از شناخت مسئله تا ساخت مدل؛ هر فصل پیش‌نیاز فصل بعدی را می‌سازد.':'From understanding the problem to building a model; each chapter prepares you for the next.','هر درس را با اجرای مثال‌ها و پاسخ دادن به تمرین تمام کن.':'Finish each lesson by running examples and answering exercises.','علامت‌گذاری به‌عنوان تکمیل‌شده':'Mark as completed','فهمیدن، با تمرین عمیق می‌شود.':'Understanding grows through practice.','یک مفهوم را بفهم، مثالش را اجرا کن و بعد سراغ قدم بعدی برو.':'Understand a concept, run its example, then move to the next step.','بازگشت به سرفصل‌ها':'Back to curriculum',
  '© 2026 BEDROUK. All rights reserved.':'© 2026 بدروک. تمام حقوق محفوظ است.','© 2026 BEDROUK.':'© ۲۰۲۶ بدروک.','All rights reserved.':'تمام حقوق محفوظ است.','Learn. Build. Grow.':'یاد بگیر. بساز. رشد کن.','Dream Big · Learn Forever · Build the Future':'بزرگ فکر کن · همیشه یاد بگیر · آینده را بساز',
  'Copied to clipboard.':'در کلیپ‌بورد کپی شد.','Clipboard unavailable; select and copy manually.':'کلیپ‌بورد در دسترس نیست؛ متن را انتخاب و دستی کپی کن.','Valid JSON ✓':'JSON معتبر است ✓','Formatted output will appear here.':'خروجی مرتب‌شده اینجا نمایش داده می‌شود.','Output will appear here.':'خروجی اینجا نمایش داده می‌شود.','Copied. Paste it into your chosen AI assistant.':'کپی شد. آن را در دستیار هوش مصنوعی دلخواهت جای‌گذاری کن.','Add at least a goal before generating a prompt.':'پیش از ساخت پرامپت، دست‌کم هدف را وارد کن.','Fill in the fields and select “Generate prompt”.':'فیلدها را پر کن و «ساخت پرامپت» را انتخاب کن.'
+ 'Dream Big  ·  Learn Forever  ·  Build the Future':'بزرگ فکر کن · همیشه یاد بگیر · آینده را بساز',
+ 'Main navigation':'منوی اصلی',
+ 'Search (Ctrl + K)':'جست‌وجو (Ctrl + K)',
+ 'Toggle ambient glow':'روشن یا خاموش کردن درخشش پس‌زمینه',
+ 'Abstract glowing neural network brain':'تصویر مفهومی شبکه عصبی درخشان',
+ 'Abstract three-dimensional data visualization':'تصویر مفهومی نمایش سه‌بعدی داده‌ها',
+ 'ECHO game world: an isometric settlement beside a river, surrounded by forests and mountains':'نمایی از جهان بازی اکو؛ سکونتگاهی کنار رودخانه، میان جنگل‌ها و کوهستان',
+ 'Glowing AI assistant visualization':'تصویر مفهومی دستیار هوش مصنوعی درخشان',
+ 'Desktop automation studio interface':'نمایی از محیط نرم‌افزار خودکارسازی دسکتاپ',
+ 'Mobile quick navigation':'ناوبری سریع موبایل',
+ 'Platform quick navigation':'ناوبری سریع پلتفرم',
+ 'KNOWLEDGE ENGINE':'موتور دانش',
+ 'IDEA':'ایده',
+ 'KNOWLEDGE':'دانش',
+ 'CREATION':'آفرینش',
+ 'AVAILABLE · BEGINNER':'در دسترس · مقدماتی',
+ 'HOW YOU WILL LEARN':'روش یادگیری شما',
+ 'THINK · BUILD · EVOLVE':'فکر کن · بساز · تکامل بده',
+ 'FA · EN TERMS':'اصطلاحات فارسی و انگلیسی',
+ 'THINK WITH AI · NOT FOR AI':'با هوش مصنوعی فکر کن، نه به‌جای آن',
+ 'CONTEXT · REASONING · REVIEW':'زمینه · استدلال · بازبینی',
+ 'YOUR LEARNING ROADMAP':'نقشه راه یادگیری شما',
+ '06 CHAPTERS':'۶ فصل',
+ 'CHAPTER 01':'فصل ۰۱',
+ 'BUILD YOUR OWN AI WORKFLOW':'گردش‌کار هوش مصنوعی خودت را بساز',
+ 'LEARNING LAB':'آزمایشگاه یادگیری',
+ 'DATA → MODEL':'داده ← مدل',
+ 'OUTPUT ↗':'خروجی ↗',
+ 'X · FEATURES':'X · ویژگی‌ها',
+ 'THE LEARNING PATH':'مسیر یادگیری',
+ '12 MIN READ':'۱۲ دقیقه مطالعه',
+ 'KEEP BUILDING':'به ساختن ادامه بده',
+ 'Copyright and usage information':'اطلاعات حقوق مالکیت و استفاده',
+ 'SOFTWARE DEVELOPMENT':'توسعه نرم‌افزار',
+ '06 TOOLS':'۶ ابزار',
+ 'Search':'جست‌وجو',
+ 'e.g. Patient Python tutor':'مثلاً: مدرس صبور پایتون',
+ 'Describe the task clearly...':'وظیفه را شفاف توضیح بده...',
+ 'Your level, project details, or source material...':'سطح دانش، جزئیات پروژه یا منبع موردنظر...',
+ 'e.g. Explain in simple Persian; state uncertainty.':'مثلاً: ساده و فارسی توضیح بده و موارد نامطمئن را مشخص کن.',
+ 'Paste or type your text here...':'متن را اینجا وارد یا جای‌گذاری کن...',
+ 'Enter text or a Base64 string...':'متن یا رشته Base64 را وارد کن...',
+ 'Search text, query values, or URL components...':'متن، مقدارهای جست‌وجو یا اجزای نشانی را جست‌وجو کن...',
+ 'Choose a color':'یک رنگ انتخاب کن',
+ 'Search courses, tools, projects...':'دوره‌ها، ابزارها و پروژه‌ها را جست‌وجو کن...',
+ 'Search the platform...':'در پلتفرم جست‌وجو کن...',
+ 'BEDROUK cinematic space landscape artwork':'تصویر سینمایی چشم‌انداز فضایی بدروک'
  };
  const en={
  'خانه':'Home','آکادمی':'Academy','آزمایشگاه هوش مصنوعی':'AI Lab','پروژه‌ها':'Projects','ابزارها':'Tools','انجمن':'Community','درباره':'About','بیشتر':'More','رفتن به محتوای اصلی':'Skip to content',
@@ -124,10 +171,10 @@
   if(document.body)document.body.dir=lang==='fa'?'rtl':'ltr';
   document.documentElement.classList.toggle('is-rtl',lang==='fa');
   document.querySelectorAll('[data-language-switch]').forEach(button=>{
-   button.textContent=lang==='fa'?'EN':'فا';
+   button.textContent=lang==='fa'?'FA':'EN';
    button.setAttribute('aria-label',lang==='fa'?'Switch to English':'تغییر زبان به فارسی');
    button.title=lang==='fa'?'Switch to English':'تغییر زبان به فارسی';
-   button.setAttribute('aria-pressed',lang==='en'?'true':'false');
+   button.setAttribute('aria-pressed',lang==='fa'?'true':'false');
   });
   if(document.title){
    const originalTitle=document.documentElement.dataset.originalTitle||document.title;
