@@ -14,7 +14,7 @@
 
 **A personal digital space for technology, projects, and continuous learning.**
 
-[🌐 Open Website](https://bedrouk1.github.io/Bedrouk/) · [🧠 Explore AI Lab](https://bedrouk1.github.io/Bedrouk/#ai-lab) · [📚 Open ML Academy](https://bedrouk1.github.io/Bedrouk/academy.html) · [💻 Repository](https://github.com/Bedrouk1/Bedrouk)
+[🌐 Open Website](https://bedrouk1.github.io/Bedrouk/) · [🧠 Explore AI Lab](https://bedrouk1.github.io/Bedrouk/#ai-lab) · [🎓 Academy Hub](https://bedrouk1.github.io/Bedrouk/academy.html) · [🤖 AI Tools Academy](https://bedrouk1.github.io/Bedrouk/ai-tools-academy.html) · [📚 ML Academy](https://bedrouk1.github.io/Bedrouk/ml-academy.html) · [💻 Repository](https://github.com/Bedrouk1/Bedrouk)
 
 </div>
 
@@ -33,7 +33,8 @@ BEDROUK is a personal portfolio and learning hub. The main page uses a dark futu
 - 🪐 Custom vector artwork for the hero and profile sections
 - ✨ Lightweight scroll reveals, navigation feedback, and reduced-glow mode
 - 🧩 Project cards for AURA Agent, ECHO: The Last Civilization, and Macro Studio
-- 🧠 Dedicated AI Lab for ChatGPT, Claude, LLMs, prompt engineering, and AI workflows
+- 🎓 Academy hub with separate AI Tools & LLMs and Machine Learning learning paths
+- 🧠 Interactive AI Tools curriculum covering prompting, ChatGPT, Claude, AI coding, workflows, quizzes, and progress tracking
 - 📚 Separate Machine Learning Academy with interactive lessons
 - ♿ Keyboard-friendly navigation, focus states, and reduced-motion support
 - ⚡ Static website with no build step or runtime framework required
