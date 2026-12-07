@@ -36,3 +36,6 @@ body[dir=rtl] .section-heading{direction:rtl}body[dir=rtl] .lesson-topline,body[
 @keyframes treeSway{50%{transform:translateY(-5px) rotate(2deg)}}
 @media(max-width:600px){.math-head{align-items:flex-start;flex-direction:column}.math-chip{align-self:flex-start}.algo-flow{gap:7px}.flow-node{width:82px;height:65px;font-size:10px}.scale-demo{gap:12px}.scale-demo small{font-size:7px}.forest-demo{gap:7px}.tree{width:48px}}
 @media(prefers-reduced-motion:reduce){.math-lab *, .math-lab *:before{animation:none!important;transition:none!important}}
+
+.academy-mobile-dock{display:none}
+@media(max-width:620px){body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}.academy-mobile-dock{position:fixed;bottom:0;left:0;right:0;z-index:150;display:grid;grid-template-columns:repeat(5,1fr);padding:8px 7px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #7382bd39;background:#060a18ee;backdrop-filter:blur(18px)}.academy-mobile-dock a{display:grid;justify-items:center;gap:1px;color:#98a7c4;font-size:17px}.academy-mobile-dock small{font:8px Inter,Vazirmatn,sans-serif}.academy-mobile-dock a.selected,.academy-mobile-dock a:hover{color:#c4a4ff}}
