@@ -105,3 +105,18 @@ BEDROUK یک فضای دیجیتال شخصی برای معرفی پروژه‌�
 <sub>BEDROUK · Personal project</sub>
 
 </div>
+
+
+---
+
+## Copyright & usage
+
+The BEDROUK name, original visual design, page layouts, written learning content, illustrations, and project-specific source code in this repository are protected by copyright, unless a component is explicitly identified as third-party material.
+
+**All rights reserved.** Public availability of this repository does not grant permission to reproduce, republish, rebrand, or commercially reuse the original work. Please request written permission before reusing substantial portions of the site's original design, text, illustrations, or code.
+
+Third-party libraries, fonts, trademarks, and linked services remain the property of their respective owners and are governed by their own terms. This notice does not claim ownership of third-party material.
+
+For permissions or copyright concerns, contact: **bedroukx@gmail.com**.
+
+See [Copyright & Usage](copyright.html) on the live website.
