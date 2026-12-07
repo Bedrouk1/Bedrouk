@@ -4,7 +4,7 @@
 
 # ✦ BEDROUK
 
-### Personal Portfolio · AI Lab · Machine Learning Academy
+### Digital Technology Platform · Academy · AI Lab · Tools
 
 <p>
   <img src="https://img.shields.io/badge/STATUS-ACTIVE-22c55e?style=for-the-badge" alt="Project status: active" />
@@ -12,9 +12,9 @@
   <img src="https://img.shields.io/badge/HOSTING-GITHUB%20PAGES-06b6d4?style=for-the-badge" alt="GitHub Pages" />
 </p>
 
-**A personal digital space for technology, projects, and continuous learning.**
+**A digital universe for learning, AI exploration, practical utilities, and creative technology projects.**
 
-[🌐 Open Website](https://bedrouk1.github.io/Bedrouk/) · [🧠 Explore AI Lab](https://bedrouk1.github.io/Bedrouk/#ai-lab) · [🎓 Academy Hub](https://bedrouk1.github.io/Bedrouk/academy.html) · [🤖 AI Tools Academy](https://bedrouk1.github.io/Bedrouk/ai-tools-academy.html) · [📚 ML Academy](https://bedrouk1.github.io/Bedrouk/ml-academy.html) · [💻 Repository](https://github.com/Bedrouk1/Bedrouk)
+[🌐 Open Platform](https://bedrouk1.github.io/Bedrouk/) · [🧠 Explore AI Lab](https://bedrouk1.github.io/Bedrouk/ai-lab.html) · [🧰 Tools](https://bedrouk1.github.io/Bedrouk/tools.html) · [🚀 Projects](https://bedrouk1.github.io/Bedrouk/projects.html) · [🌐 Community](https://bedrouk1.github.io/Bedrouk/community.html) · [🎓 Academy Hub](https://bedrouk1.github.io/Bedrouk/academy.html) · [🤖 AI Tools Academy](https://bedrouk1.github.io/Bedrouk/ai-tools-academy.html) · [📚 ML Academy](https://bedrouk1.github.io/Bedrouk/ml-academy.html) · [💻 Repository](https://github.com/Bedrouk1/Bedrouk)
 
 </div>
 
@@ -24,7 +24,7 @@
 
 ### Overview
 
-BEDROUK is a personal portfolio and learning hub. The main page uses a dark futuristic visual identity, while the separate Machine Learning Academy provides a focused learning space.
+BEDROUK is a multi-section digital technology platform for learning, AI experimentation, practical browser utilities, projects, and community resources. A personal About page remains available, but it is no longer the main purpose of the homepage.
 
 ### Highlights
 
@@ -32,7 +32,10 @@ BEDROUK is a personal portfolio and learning hub. The main page uses a dark futu
 - 📱 Responsive layouts for desktop, tablet, and mobile
 - 🪐 Custom vector artwork for the hero and profile sections
 - ✨ Lightweight scroll reveals, navigation feedback, and reduced-glow mode
-- 🧩 Project cards for AURA Agent, ECHO: The Last Civilization, and Macro Studio
+- 🧩 Dedicated project showcase for AURA Agent, ECHO: The Last Civilization, and Macro Studio
+- 🧰 Browser-based Tools deck: text analysis, case conversion, JSON formatting, Base64/URL conversion, and whitespace cleanup
+- 🧪 AI Lab with a local prompt blueprint builder
+- 🌐 Dedicated Community and About pages
 - 🎓 Academy hub with separate AI Tools & LLMs and Machine Learning learning paths
 - 🧠 Interactive AI Tools curriculum covering prompting, ChatGPT, Claude, AI coding, workflows, quizzes, and progress tracking
 - 📚 Separate Machine Learning Academy with interactive lessons
@@ -43,7 +46,16 @@ BEDROUK is a personal portfolio and learning hub. The main page uses a dark futu
 
 ```text
 Bedrouk/
-├── index.html                    # Main responsive portfolio
+├── index.html                    # Main Digital Universe platform homepage
+├── ai-lab.html                   # AI concepts and interactive prompt builder
+├── projects.html                 # Dedicated project showcase
+├── tools.html                    # Browser-based utility deck
+├── community.html                # Community resources and feedback
+├── about.html                    # Platform background and principles
+├── assets/css/platform.css       # Shared platform design system
+├── assets/css/tools.css          # Tools page styles
+├── assets/js/platform.js         # Shared navigation and interactions
+├── assets/js/tools.js            # Functional browser utilities
 ├── academy.html                  # Machine Learning learning space
 ├── academy.css                   # Academy styles
 ├── academy.js                    # Academy interactions
@@ -80,7 +92,7 @@ No build step is required for the static website.
 
 ### درباره پروژه
 
-BEDROUK یک فضای دیجیتال شخصی برای معرفی پروژه‌ها، مسیر یادگیری و آزمایش فناوری‌های مختلف است. صفحه اصلی با طراحی تاریک و آینده‌نگر بازطراحی شده و آکادمی یادگیری ماشین همچنان به‌صورت یک صفحه مستقل در دسترس است.
+BEDROUK یک پلتفرم مستقل فناوری برای آموزش، آزمایش هوش مصنوعی، ابزارهای کاربردی و معرفی پروژه‌هاست. بخش معرفی شخصی فقط یکی از قسمت‌های سایت است و صفحه اصلی روی امکانات پلتفرم تمرکز دارد.
 
 ### امکانات
 
@@ -88,7 +100,10 @@ BEDROUK یک فضای دیجیتال شخصی برای معرفی پروژه‌�
 - 📱 سازگار با موبایل، تبلت و دسکتاپ
 - 🪐 تصویرسازی‌های برداری اختصاصی برای بخش اصلی و پروفایل
 - ✨ انیمیشن‌های سبک، منوی موبایل و حالت کاهش نورهای تزئینی
-- 🧩 معرفی پروژه‌های AURA Agent، ECHO و Macro Studio
+- 🧩 صفحه مستقل پروژه‌های AURA Agent، ECHO و Macro Studio
+- 🧰 ابزارهای آنلاین برای تحلیل متن، قالب‌بندی JSON، تبدیل Base64 و URL و پاک‌سازی فاصله‌ها
+- 🧪 آزمایشگاه AI با سازنده تعاملی پرامپت
+- 🌐 صفحه‌های مستقل Community و About
 - 🧠 حفظ آکادمی مستقل آموزش Machine Learning
 - ♿ پشتیبانی از صفحه‌کلید و تنظیمات کاهش حرکت
 - ⚡ بدون نیاز به فرایند Build یا فریم‌ورک اجرایی
