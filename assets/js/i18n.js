@@ -71,39 +71,110 @@
  'ذخیره پیشرفت در این مرورگر در دسترس نیست.':'Progress saving is unavailable in this browser.',
  'فصل از ۶ فصل تکمیل شده':'of 6 chapters completed'
  };
- const norm=s=>s.replace(/\s+/g,' ').trim();
+ const norm=s=>String(s).replace(/\s+/g,' ').trim();
  const langKey='bedrouk-language';
- let lang=localStorage.getItem(langKey)||'fa';
- const faMap=new Map(Object.entries(fa).filter(([a])=>!/[\u0600-\u06FF]/.test(a)).map(([a,b])=>[norm(a),b]));
- const enMap=new Map([...Object.entries(fa).map(([english,persian])=>[norm(persian),english]),...Object.entries(en).map(([persian,english])=>[norm(persian),english])]);
- function translateNode(n,target){
-  if(n.nodeType===Node.TEXT_NODE){const raw=n.nodeValue;if(!raw||!raw.trim())return;const t=norm(raw);if(/^[\d\W_]+$/.test(t))return;const out=(target==='fa'?faMap:enMap).get(t);if(out!==undefined)n.nodeValue=raw.replace(raw.trim(),out);return}
-  if(n.nodeType!==Node.ELEMENT_NODE)return;
-  if(n.matches('script,style,code,pre,svg,[data-no-translate]'))return;
-  for(const a of ['placeholder','aria-label','title','alt']){
-   const v=n.getAttribute(a);if(!v)continue;const out=(target==='fa'?faMap:enMap).get(norm(v));if(out!==undefined)n.setAttribute(a,out);
+ const textOriginal=new WeakMap();
+ const attrOriginal=new WeakMap();
+ let lang='fa';
+ try{lang=localStorage.getItem(langKey)==='en'?'en':'fa'}catch(_){}
+ const faMap=new Map(Object.entries(fa).map(([english,persian])=>[norm(english),persian]));
+ const enMap=new Map([
+  ...Object.entries(fa).map(([english,persian])=>[norm(persian),english]),
+  ...Object.entries(en).map(([persian,english])=>[norm(persian),english])
+ ]);
+ function getOriginalText(node){
+  if(!textOriginal.has(node))textOriginal.set(node,node.nodeValue);
+  return textOriginal.get(node);
+ }
+ function getOriginalAttr(el,name){
+  let attrs=attrOriginal.get(el);
+  if(!attrs){attrs=new Map();attrOriginal.set(el,attrs)}
+  if(!attrs.has(name))attrs.set(name,el.getAttribute(name));
+  return attrs.get(name);
+ }
+ function translateNode(node,target){
+  if(node.nodeType===Node.TEXT_NODE){
+   const original=getOriginalText(node);
+   if(!original||!original.trim())return;
+   const clean=norm(original);
+   if(/^[\d\W_]+$/.test(clean))return;
+   const map=target==='fa'?faMap:enMap;
+   const translated=map.get(clean);
+   const output=target==='fa'?(translated===undefined?original:original.replace(original.trim(),translated)):(translated===undefined?original:original.replace(original.trim(),translated));
+   if(node.nodeValue!==output)node.nodeValue=output;
+   return;
   }
-  for(const c of [...n.childNodes])translateNode(c,target);
+  if(node.nodeType!==Node.ELEMENT_NODE)return;
+  if(node.matches('script,style,code,pre,svg,[data-no-translate]'))return;
+  for(const name of ['placeholder','aria-label','title','alt']){
+   if(!node.hasAttribute(name))continue;
+   const original=getOriginalAttr(node,name);
+   if(original===null)continue;
+   const translated=(target==='fa'?faMap:enMap).get(norm(original));
+   const output=translated===undefined?original:translated;
+   if(node.getAttribute(name)!==output)node.setAttribute(name,output);
+  }
+  for(const child of [...node.childNodes])translateNode(child,target);
  }
  function setLanguage(target){
-  lang=target==='en'?'en':'fa';localStorage.setItem(langKey,lang);
-  document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';
-  document.body.dir=lang==='fa'?'rtl':'ltr';document.documentElement.classList.toggle('is-rtl',lang==='fa');
-  document.querySelectorAll('[data-language-switch]').forEach(b=>{b.textContent=lang==='fa'?'EN':'فارسی';b.setAttribute('aria-label',lang==='fa'?'Switch to English':'تغییر زبان به فارسی');b.title=lang==='fa'?'Switch to English':'تغییر زبان به فارسی'});
-  if(document.title){const m=(lang==='fa'?faMap:enMap).get(norm(document.title));if(m)document.title=m}
-  translateNode(document.body,lang);
+  lang=target==='en'?'en':'fa';
+  try{localStorage.setItem(langKey,lang)}catch(_){}
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==='fa'?'rtl':'ltr';
+  if(document.body)document.body.dir=lang==='fa'?'rtl':'ltr';
+  document.documentElement.classList.toggle('is-rtl',lang==='fa');
+  document.querySelectorAll('[data-language-switch]').forEach(button=>{
+   button.textContent=lang==='fa'?'EN':'فا';
+   button.setAttribute('aria-label',lang==='fa'?'Switch to English':'تغییر زبان به فارسی');
+   button.title=lang==='fa'?'Switch to English':'تغییر زبان به فارسی';
+   button.setAttribute('aria-pressed',lang==='en'?'true':'false');
+  });
+  if(document.title){
+   const originalTitle=document.documentElement.dataset.originalTitle||document.title;
+   document.documentElement.dataset.originalTitle=originalTitle;
+   const translated=(lang==='fa'?faMap:enMap).get(norm(originalTitle));
+   document.title=translated===undefined?originalTitle:translated;
+  }
+  if(document.body)translateNode(document.body,lang);
   document.dispatchEvent(new CustomEvent('bedrouk:languagechange',{detail:{language:lang}}));
  }
  function addSwitcher(){
-  const header=document.querySelector('header');if(!header||header.querySelector('[data-language-switch]'))return;
-  const b=document.createElement('button');b.type='button';b.className='language-switcher';b.dataset.languageSwitch='';b.textContent=lang==='fa'?'EN':'فارسی';b.setAttribute('aria-label',lang==='fa'?'Switch to English':'تغییر زبان به فارسی');b.title=b.getAttribute('aria-label');
-  const host=header.querySelector('.header-actions,.nav-shell,.top-actions')||header;
-  host.appendChild(b);b.addEventListener('click',()=>setLanguage(lang==='fa'?'en':'fa'));
-  const legacy=document.querySelector('#languageBtn,.language-btn');if(legacy&&legacy!==b)legacy.remove();
+  const header=document.querySelector('header');
+  if(!header)return;
+  let button=header.querySelector('[data-language-switch]');
+  if(!button){
+   button=document.createElement('button');
+   button.type='button';
+   button.className='language-switcher';
+   button.dataset.languageSwitch='';
+   const host=header.querySelector('.header-actions,.nav-shell,.top-actions')||header;
+   host.appendChild(button);
+   button.addEventListener('click',()=>setLanguage(lang==='fa'?'en':'fa'));
+  }else{
+   const replacement=button.cloneNode(true);
+   button.replaceWith(replacement);
+   replacement.addEventListener('click',()=>setLanguage(lang==='fa'?'en':'fa'));
+   button=replacement;
+  }
+  const legacy=document.querySelector('#languageBtn,.language-btn');
+  if(legacy&&legacy!==button)legacy.remove();
  }
- function init(){document.documentElement.setAttribute('translate','no');document.querySelector('meta[name="google"]')?.setAttribute('content','notranslate');addSwitcher();setLanguage(lang)}
+ function init(){
+  document.documentElement.setAttribute('translate','no');
+  document.querySelector('meta[name="google"]')?.setAttribute('content','notranslate');
+  addSwitcher();
+  setLanguage(lang);
+ }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
- const mo=new MutationObserver(records=>{for(const r of records){if(r.type==='childList'){for(const n of r.addedNodes)translateNode(n,lang)}else if(r.type==='characterData')translateNode(r.target,lang)}});
- mo.observe(document.documentElement,{subtree:true,childList:true,characterData:true});
+ const observer=new MutationObserver(records=>{
+  for(const record of records){
+   if(record.type==='childList'){
+    for(const node of record.addedNodes)translateNode(node,lang);
+   }else if(record.type==='characterData'){
+    translateNode(record.target,lang);
+   }
+  }
+ });
+ observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true});
  window.BEDROUK_I18N={get language(){return lang},setLanguage};
 })();
