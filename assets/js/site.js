@@ -1,3 +1,4 @@
+/* BEDROUK site interactions. Copyright © 2026 BEDROUK. All rights reserved. See /copyright.html. */
 'use strict';
 
 const menuButton = document.querySelector('[data-menu-toggle]');
