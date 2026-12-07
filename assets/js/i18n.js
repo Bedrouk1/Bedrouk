@@ -75,7 +75,7 @@
  const langKey='bedrouk-language';
  let lang=localStorage.getItem(langKey)||'fa';
  const faMap=new Map(Object.entries(fa).filter(([a])=>!/[\u0600-\u06FF]/.test(a)).map(([a,b])=>[norm(a),b]));
- const enMap=new Map(Object.entries(en).map(([a,b])=>[norm(a),b]));
+ const enMap=new Map([...Object.entries(fa).map(([english,persian])=>[norm(persian),english]),...Object.entries(en).map(([persian,english])=>[norm(persian),english])]);
  function translateNode(n,target){
   if(n.nodeType===Node.TEXT_NODE){const raw=n.nodeValue;if(!raw||!raw.trim())return;const t=norm(raw);if(/^[\d\W_]+$/.test(t))return;const out=(target==='fa'?faMap:enMap).get(t);if(out!==undefined)n.nodeValue=raw.replace(raw.trim(),out);return}
   if(n.nodeType!==Node.ELEMENT_NODE)return;
