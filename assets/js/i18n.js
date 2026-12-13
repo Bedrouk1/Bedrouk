@@ -62,6 +62,23 @@
  'Search courses, tools, projects...':'دوره‌ها، ابزارها و پروژه‌ها را جست‌وجو کن...',
  'Search the platform...':'در پلتفرم جست‌وجو کن...',
  'BEDROUK cinematic space landscape artwork':'تصویر سینمایی چشم‌انداز فضایی بدروک'
+,
+  'THE BEDROUK CORE':'هسته بدروک',
+  'Ideas become':'ایده‌ها تبدیل می‌شوند به',
+  'worlds.':'جهان.',
+  'A digital workspace for learning, exploring AI, building useful tools, and turning ambitious ideas into real projects.':'فضایی دیجیتال برای یادگیری، کشف هوش مصنوعی، ساخت ابزارهای کاربردی و تبدیل ایده‌های بزرگ به پروژه‌های واقعی.',
+  'Explore the platform':'کاوش در پلتفرم',
+  'View projects':'دیدن پروژه‌ها',
+  'LEARN':'یادگیری',
+  'EXPERIMENT':'آزمایش',
+  'BUILD':'ساختن',
+  'CORE SYSTEM / 001':'هسته مرکزی / ۰۰۱',
+  'AN INTERACTIVE DIGITAL ARTIFACT':'مصنوع دیجیتال تعاملی',
+  'BEDROUK CORE / 001':'هسته بدروک / ۰۰۱',
+  'LIVE 3D EXPERIENCE':'تجربه سه‌بعدی زنده',
+  '3D SYSTEM ONLINE':'سامانه سه‌بعدی فعال است',
+  'DRAG TO ROTATE · MOVE TO INTERACT':'برای چرخش بکش · برای تعامل حرکت بده',
+  'SCROLL TO EXPLORE':'برای کاوش اسکرول کن'
  };
  const en={
  'خانه':'Home','آکادمی':'Academy','آزمایشگاه هوش مصنوعی':'AI Lab','پروژه‌ها':'Projects','ابزارها':'Tools','انجمن':'Community','درباره':'About','بیشتر':'More','رفتن به محتوای اصلی':'Skip to content',
