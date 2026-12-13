@@ -118,7 +118,7 @@
       particlePositions[i*3]=Math.cos(theta)*radius;particlePositions[i*3+1]=y;particlePositions[i*3+2]=Math.sin(theta)*radius-1.8;
     }
     const particleGeometry=new THREE.BufferGeometry();particleGeometry.setAttribute('position',new THREE.BufferAttribute(particlePositions,3));
-    const particleField=new THREE.Points(particleGeometry,new THREE.PointsMaterial({color:0xb48aff,size:mobile?.018:.014,transparent:true,opacity:.54,sizeAttenuation:true,depthWrite:false}));
+    const particleField=new THREE.Points(particleGeometry,new THREE.PointsMaterial({color:0xb48aff,size:mobile ? .018 : .014,transparent:true,opacity:.54,sizeAttenuation:true,depthWrite:false}));
     scene.add(particleField);
 
     const pointer={x:0,y:0,down:false,lastX:0,lastY:0,dragX:0,dragY:0};
