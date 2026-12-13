@@ -74,7 +74,7 @@
         arr[n*3]=Math.cos(a)*r;arr[n*3+1]=(Math.random()-.5)*5;arr[n*3+2]=-1.5+Math.sin(a)*r;
       }
       const particleGeo=new THREE.BufferGeometry();particleGeo.setAttribute('position',new THREE.BufferAttribute(arr,3));
-      const particles=new THREE.Points(particleGeo,new THREE.PointsMaterial({color:0xb78aff,size:mobile?.014:.011,transparent:true,opacity:.42,depthWrite:false}));
+      const particles=new THREE.Points(particleGeo,new THREE.PointsMaterial({color:0xb78aff,size:mobile ? .014 : .011,transparent:true,opacity:.42,depthWrite:false}));
       scene.add(particles);
 
       const pointer={x:0,y:0};
