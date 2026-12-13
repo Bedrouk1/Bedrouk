@@ -78,7 +78,39 @@
   'LIVE 3D EXPERIENCE':'تجربه سه‌بعدی زنده',
   '3D SYSTEM ONLINE':'سامانه سه‌بعدی فعال است',
   'DRAG TO ROTATE · MOVE TO INTERACT':'برای چرخش بکش · برای تعامل حرکت بده',
-  'SCROLL TO EXPLORE':'برای کاوش اسکرول کن'
+  'SCROLL TO EXPLORE':'برای کاوش اسکرول کن',
+
+  'Home':'صفحه اصلی',
+  'More':'بیشتر',
+  'Open navigation':'باز کردن منو',
+  'Close navigation':'بستن منو',
+  'Search BEDROUK':'جست‌وجو در بدروک',
+  'Search courses, tools, projects...':'جست‌وجوی دوره‌ها، ابزارها و پروژه‌ها...',
+  'Press ESC to close · CTRL + K to open':'برای بستن ESC و برای باز کردن CTRL + K را بزنید',
+  'WELCOME TO BEDROUK':'به بدروک خوش آمدید',
+  'Learn.':'یاد بگیر.',
+  'Build.':'بساز.',
+  'Grow.':'رشد کن.',
+  'A digital technology platform for learning, building, and exploring the world of technology.':'پلتفرمی دیجیتال برای یادگیری، ساختن و کشف دنیای فناوری.',
+  'Explore Academy':'ورود به آکادمی',
+  'Discover Projects':'مشاهده پروژه‌ها',
+  'Learning Paths':'مسیرهای یادگیری',
+  'Featured Projects':'پروژه‌های منتخب',
+  'AI Tools & Models':'ابزارها و مدل‌های هوش مصنوعی',
+  'Useful Tools':'ابزارهای کاربردی',
+  'Start with a clear path':'با یک مسیر روشن شروع کن',
+  'BEDROUK — Learn. Build. Grow.':'بدروک — یاد بگیر. بساز. رشد کن.',
+  'BEDROUK Academy — آکادمی هوش مصنوعی و یادگیری ماشین':'آکادمی بدروک — آموزش هوش مصنوعی و یادگیری ماشین',
+  'BEDROUK AI Lab — Explore and Build with AI':'آزمایشگاه هوش مصنوعی بدروک — کشف و ساخت با هوش مصنوعی',
+  'Projects — BEDROUK':'پروژه‌ها — بدروک',
+  'BEDROUK Tools — Browser Utilities':'ابزارهای بدروک — ابزارهای مرورگر'
+,
+
+  'KNN، K-Means و Random Forest':'الگوریتم‌های KNN، K-Means و جنگل تصادفی',
+  'AI TOOLS ACADEMY':'آکادمی ابزارهای هوش مصنوعی',
+  'ChatGPT ↗':'چت‌جی‌پی‌تی ↗',
+  'Claude ↗':'کلود ↗'
+
  };
  const en={
  'خانه':'Home','آکادمی':'Academy','آزمایشگاه هوش مصنوعی':'AI Lab','پروژه‌ها':'Projects','ابزارها':'Tools','انجمن':'Community','درباره':'About','بیشتر':'More','رفتن به محتوای اصلی':'Skip to content',
