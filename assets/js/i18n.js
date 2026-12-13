@@ -104,6 +104,12 @@
   'BEDROUK AI Lab — Explore and Build with AI':'آزمایشگاه هوش مصنوعی بدروک — کشف و ساخت با هوش مصنوعی',
   'Projects — BEDROUK':'پروژه‌ها — بدروک',
   'BEDROUK Tools — Browser Utilities':'ابزارهای بدروک — ابزارهای مرورگر'
+,
+
+  'KNN، K-Means و Random Forest':'الگوریتم‌های KNN، K-Means و جنگل تصادفی',
+  'AI TOOLS ACADEMY':'آکادمی ابزارهای هوش مصنوعی',
+  'ChatGPT ↗':'چت‌جی‌پی‌تی ↗',
+  'Claude ↗':'کلود ↗'
 
  };
  const en={
